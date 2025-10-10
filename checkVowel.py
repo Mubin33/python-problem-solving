@@ -1,3 +1,4 @@
+import utils.session
 def check(str):
     vowel = 0
     for i in str:
